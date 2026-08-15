@@ -32,3 +32,18 @@ msbuild.wrn
 
 # Visual Studio 2015
 .vs/
+
+values.tfvars
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+crash.log
+
+# Sensitive Terraform variables
+values.tfvars
+*.tfvars
+
+publish/
